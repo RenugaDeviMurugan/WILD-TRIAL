@@ -51,3 +51,9 @@ Watch the gameplay demonstration on my LinkedIn profile.
 
 ## Developer
 Developed as a Java programming project.
+
+## 🔗 LinkedIn Project Post
+
+Check out my project journey and gameplay demonstration on LinkedIn:
+
+[View WILD TRAIL Project Post](https://lnkd.in/p/gZvNbmRN)
